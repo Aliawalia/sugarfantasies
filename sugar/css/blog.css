@@ -1,159 +1,176 @@
-html {
-      scrollbar-color: #000000 transparent;
-      height: 100vh;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    ::selection {
-      color: #ffffff;
-      background: rgba(87, 0, 0, 0.7);
-    }
-
-    body {
-
-      font-family: Aref Ruqaa;
-      background-image: linear-gradient(to right, #16060a), url('/blog/bg.webp');
-      background-blend-mode: hard-light;
-      background-size: contain;
-    }
-
-    .container {
-      width: 800px;
-      margin: 0 auto;
-      margin-top: 50px;
-      padding: 1px;
-      display: flex;
-      gap: 5px;
-      animation: fade 0.4s ease;
-      height: 800px;
-    }
-
-    @keyframes fade {
-      from {
-        opacity: 0;
+@font-face {
+        font-family: "Rundkursiv";
+        src: url("https://file.garden/Zj1sfPoh-G9Y8BHe/Rundkursiv.ttf")
+          format("truetype");
+        font-weight: normal;
+        font-style: normal;
       }
 
-      to {
-        opacity: 1;
+      @font-face {
+        font-family: "Dante";
+        src: url("https://file.garden/Zj1sfPoh-G9Y8BHe/Dante.ttf")
+          format("truetype");
+        font-weight: normal;
+        font-style: normal;
       }
-    }
+      html {
+        scrollbar-color: transparent transparent;
+      }
 
-    .left {
-      width: 25%;
-    }
+      * {
+        box-sizing: border-box;
+      }
 
-    .pfp {
-      width: 90%;
-      margin: 0 auto;
-      display: block;
-      margin-bottom: 10px;
-      outline: #2e1313 1px solid;
-      outline-offset: 2px;
-      float: right;
-      display: inline-block;
-    }
+      ::selection {
+        color: #ffffff;
+        background: #0490dd;
+      }
 
-    .month {
-      display: block;
-      font-size: 13px;
-      font-weight: bold;
-      margin: 5px 0;
-      background-color: #2b0c0c;
-      padding: 0px 3px 2px;
-      border-left: 3px solid #763737;
-      font-style: italic;
-      color: #bb9e8e;
-      display: inline-block;
-      width: 100%;
-    }
+      body {
+        background: url(/blog/bg.webp);
+        background-size: cover;
+        font-family: "Dante";
+        font-size: 1.4em;
+        margin: 0;
+        background-attachment: fixed;
+        background-position: center;
+      }
 
-    .right {
-      width: 70%;
+      .container {
+        width: 810px;
+        height: 1100px;
+        margin: 0 auto;
+        padding-bottom: 10px;
+      }
+      .flex {
+        display: flex;
+        height: 80%;
+      }
+      header {
+        width: 100%;
+        background: url(/blog/header.webp);
+        height: 20%;
+        background-size: cover;
+        background-position: center;
+        border-bottom: 1px solid #5e5149;
+      }
+      .left {
+        width: 25%;
+        padding: 10px;
+      }
 
-    }
+      .pfp {
+        width: 100%;
+        margin: 0 auto;
+        display: block;
+        margin-bottom: 10px;
+        float: right;
+        display: inline-block;
+      }
 
-    .left button {
-      width: 90%;
-      font-family: Aref Ruqaa;
-      border-radius: 0;
-      border: 1px solid #251717;
-      background-color: #190c0c;
-      padding-bottom: 5px;
-      margin-bottom: 5px;
-      margin-left: auto;
+      .month {
+        display: block;
+        font-size: 16px;
+        font-weight: bold;
+        margin: 5px 0;
+        background-color: #241d18;
+        padding: 3px 0px 2px 4px;
+        border-left: solid 3px #594a41;
+        font-style: italic;
+        color: #a8a3a0;
+        display: inline-block;
+        width: 100%;
+        font-family: Rundkursiv;
+        letter-spacing: 2px;
+      }
 
-    }
+      .right {
+        width: 75%;
+        padding: 10px;
+        border-width: 0 0 0 1px;
+        border-style: solid;
+        border-image: linear-gradient(to bottom, #5e5149, rgba(0, 0, 0, 0)) 1
+          100%;
+        background: linear-gradient(0deg, #33281ecc 0%, rgba(0, 0, 0, 0) 100%);
+      }
 
-    .left button span {
-      color: #b4a7a7;
-    }
+      .left button {
+        width: 90%;
+        font-family: Dante;
+        border-radius: 0;
+        display: inline-block;
+        border: 1px solid #29211e;
+        background-color: #0e0806;
+        padding-bottom: 5px;
+        margin-bottom: 5px;
+        margin-left: auto;
+        padding: 3px 0px 3px 0px;
+        font-size: 15px;
+      }
 
-    .left button:hover {
-      font-style: italic;
-      cursor: pointer;
-      border: 1px solid #3e2626;
-      background-color: #271212;
-    }
+      .left button span {
+        color: #b4a7a7;
+      }
 
-    .buttons {
+      .left button:hover {
+        font-style: italic;
+        cursor: pointer;
+        border: 1px solid #382d29;
+        background-color: #1d110c;
+        outline: 1px dotted #3f322e;
+        outline-offset: -4px;
+      }
 
-      display: flex;
-      justify-content: flex-end;
-      flex-direction: column;
-    }
+      .buttons {
+        display: flex;
+        justify-content: flex-end;
+        flex-direction: column;
+      }
 
-    .entry {
-      display: none;
-      animation: fade 0.4s ease;
-      margin-bottom: 55px;
-      height: 100%;
-      overflow: auto;
-    }
+      .entry {
+        display: none;
+        animation: fade 0.4s ease;
+        height: 100%;
+        overflow: auto;
+      }
 
-    .entry.active {
-      display: block;
-      padding: 0px 5px 5px 5px;
-      color: #ffd7cb;
-      padding: 1px;
-    }
+      .entry.active {
+        display: block;
+        padding: 0px 5px 5px 5px;
+        color: #c0ab9a;
+        padding: 1px;
+      }
 
-    P {
-      margin: 0px;
-      padding-left: 5px;
-    }
+      P {
+        margin: 0px;
+        margin-top: 5px;
+        padding-left: 10px;
+        font-size: 20px;
+      }
 
-    .btn.active {
-      border: 1px solid #3e2626;
-      background-color: #271212;
-    }
+      .btn.active {
+        border: 1px solid #382d29;
+        background-color: #1d110c;
+      }
 
-    h1 {
-      width: 100%;
-      ;
-      font-family: tangerine;
-      overflow: hidden;
-      background: linear-gradient(90deg, rgb(80, 0, 0) 0%, rgba(0, 0, 0, 0.89) 100%);
-      color: #000000;
-      border-top: 1px solid #000000;
-      border-bottom: 1px solid #470000;
-      border-left: 3px solid #7b0e0e;
-      margin: 0;
-      padding: 5px 0px 0px 5px;
-      font-size: 2.8em;
-      position: sticky;
-      top: -1px;
-      text-shadow: 0.03em 0.03em 0 #9e2222, -0.03em -0.03em 0 #9e2222, 0.03em -0.03em 0 #9e2222, -0.03em 0.03em 0 #9e2222, 0 0.03em 0 #9e2222, 0.03em 0 0 #9e2222, 0 -0.03em 0 #9e2222, -0.03em 0 0 #9e2222;
-    }
-
-    a {
-      color: #b80000;
-      float: right;
-    }
-
-    a:hover {
-      font-style: italic;
-      color: #ff4444;
-    }
+      h1 {
+        width: 100%;
+        overflow: hidden;
+        color: #000000;
+        margin: 0;
+        padding: 5px 0px 0px 5px;
+        font-size: 1.5em;
+        position: sticky;
+        color: transparent;
+        font-family: Rundkursiv;
+        background: linear-gradient(
+          180deg,
+          rgb(233, 226, 177) 8%,
+          rgb(182, 175, 110) 56%,
+          rgb(136, 133, 97) 76%
+        );
+        filter: drop-shadow(1px 1px #2c1700) drop-shadow(-1px -1px #2c1700)
+          drop-shadow(-1px 1px #2c1700) drop-shadow(1px -1px #2c1700);
+        background-clip: text;
+        -webkit-background-clip: text;
+      }
