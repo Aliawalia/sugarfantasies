@@ -1,9 +1,4 @@
-@font-face {
-font-family: "Avant";
-src: url("https://file.garden/Zj1sfPoh-G9Y8BHe/Avant.otf") format("opentype");
-font-weight: normal;
-font-style: normal;
-}
+
 html {
 scrollbar-color: #ffe7ad transparent;
 }
